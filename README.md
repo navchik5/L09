@@ -17,7 +17,7 @@
 Манифесты `Deployment` и `Service` для Redis и Flask (`service-devops`, порт `8000`), а также `Ingress` (`flask-ingress`, `ingressClassName: nginx`) с правилом для хоста `devops-flask-app.com` применены через `kubectl apply`. Проверка маршрутизации через `curl` подтвердила корректный ответ (`HTTP/1.1 200 OK`)
 
 ```bash
-curl -i -H "Host: devops-flask-app.com" [http://10.0.2.4:80](http://10.0.2.4:80)
+curl -i -H "Host: devops-flask-app.com" http://10.0.2.4:80
 ```
 
 <img width="837" height="168" alt="image" src="https://github.com/user-attachments/assets/e0d2c6b8-52ac-480b-b4aa-524fc1ce08ea" />
